@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/accessibility_service_description"
+    android:packageNames="com.google.android.apps.messaging,com.android.chrome" 
+    android:accessibilityEventTypes="typeAllMask"
+    android:accessibilityFlags="flagDefault"
+    android:notificationTimeout="100"
+    android:canRetrieveWindowContent="true"
+    android:settingsActivity="com.example.jarvis.MainActivity"
+/>
+<!-- Note: Removed specific package restriction to allow general access, or keep strict. 
+     Currently restricting to SMS/Chrome for demo safety. Remove packageNames to see all. -->

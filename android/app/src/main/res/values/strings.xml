@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Personal Jk</string>
+    <string name="accessibility_service_description">Allows Jk to read screen content and assist you.</string>
+</resources>

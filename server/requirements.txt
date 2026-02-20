@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+requests
+python-multipart
+# ollama (optional wrapper, or just use raw requests)
